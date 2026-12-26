@@ -1,0 +1,288 @@
+/* ==========================================================================
+   TIPOGRAFIA INSTITUCIONAL — MAGLIA
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. SUPREME (Texto, Navegação, Botões, Conteúdo)
+   Formato: WOFF2 (alta performance e compatibilidade web moderna)
+   Licença: ITF Free Font License (FFL) v2.0 - Uso pessoal e comercial autorizado
+   -------------------------------------------------------------------------- */
+
+/* Thin (100) */
+@font-face {
+  font-family: 'Supreme';
+  src: url('../Fontes/Supreme_Complete/Fonts/WEB/fonts/Supreme-Thin.woff2') format('woff2');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Supreme';
+  src: url('../Fontes/Supreme_Complete/Fonts/WEB/fonts/Supreme-ThinItalic.woff2') format('woff2');
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Extralight (200) */
+@font-face {
+  font-family: 'Supreme';
+  src: url('../Fontes/Supreme_Complete/Fonts/WEB/fonts/Supreme-Extralight.woff2') format('woff2');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Supreme';
+  src: url('../Fontes/Supreme_Complete/Fonts/WEB/fonts/Supreme-ExtralightItalic.woff2') format('woff2');
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Light (300) */
+@font-face {
+  font-family: 'Supreme';
+  src: url('../Fontes/Supreme_Complete/Fonts/WEB/fonts/Supreme-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Supreme';
+  src: url('../Fontes/Supreme_Complete/Fonts/WEB/fonts/Supreme-LightItalic.woff2') format('woff2');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Regular (400) */
+@font-face {
+  font-family: 'Supreme';
+  src: url('../Fontes/Supreme_Complete/Fonts/WEB/fonts/Supreme-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Supreme';
+  src: url('../Fontes/Supreme_Complete/Fonts/WEB/fonts/Supreme-Italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Medium (500) */
+@font-face {
+  font-family: 'Supreme';
+  src: url('../Fontes/Supreme_Complete/Fonts/WEB/fonts/Supreme-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Supreme';
+  src: url('../Fontes/Supreme_Complete/Fonts/WEB/fonts/Supreme-MediumItalic.woff2') format('woff2');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Bold (700) */
+@font-face {
+  font-family: 'Supreme';
+  src: url('../Fontes/Supreme_Complete/Fonts/WEB/fonts/Supreme-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Supreme';
+  src: url('../Fontes/Supreme_Complete/Fonts/WEB/fonts/Supreme-BoldItalic.woff2') format('woff2');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Extrabold (800) */
+@font-face {
+  font-family: 'Supreme';
+  src: url('../Fontes/Supreme_Complete/Fonts/WEB/fonts/Supreme-Extrabold.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Supreme';
+  src: url('../Fontes/Supreme_Complete/Fonts/WEB/fonts/Supreme-ExtraboldItalic.woff2') format('woff2');
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+/* --------------------------------------------------------------------------
+   2. BOMBONIERE (Títulos e Chamadas Editoriais)
+   Formato: OTF (uso provisório em ambiente local)
+   Licença: Demonstração / Teste (Trial - Befonts). Pendente licença comercial web.
+   -------------------------------------------------------------------------- */
+
+/* Hairline (100) */
+@font-face {
+  font-family: 'Bomboniere';
+  src: url('../Fontes/bomboniere-font-family/BomboniereTest-Hairline-BF649503c6e1a69.otf') format('opentype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Bomboniere';
+  src: url('../Fontes/bomboniere-font-family/BomboniereTest-HairlineItalic-BF649503c6ca904.otf') format('opentype');
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Thin (200) */
+@font-face {
+  font-family: 'Bomboniere';
+  src: url('../Fontes/bomboniere-font-family/BomboniereTest-Thin-BF649503c709537.otf') format('opentype');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Bomboniere';
+  src: url('../Fontes/bomboniere-font-family/BomboniereTest-ThinItalic-BF649503c70923b.otf') format('opentype');
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ExtraLight (250 / fallback 200) */
+@font-face {
+  font-family: 'Bomboniere';
+  src: url('../Fontes/bomboniere-font-family/BomboniereTest-ExtraLight-BF649503c69665a.otf') format('opentype');
+  font-weight: 250;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Bomboniere';
+  src: url('../Fontes/bomboniere-font-family/BomboniereTest-ExtraLightItalic-BF649503c6cc049.otf') format('opentype');
+  font-weight: 250;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Light (300) */
+@font-face {
+  font-family: 'Bomboniere';
+  src: url('../Fontes/bomboniere-font-family/BomboniereTest-Light-BF649503c6f0224.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Bomboniere';
+  src: url('../Fontes/bomboniere-font-family/BomboniereTest-LightItalic-BF649503c6e17d5.otf') format('opentype');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Regular (400) */
+@font-face {
+  font-family: 'Bomboniere';
+  src: url('../Fontes/bomboniere-font-family/BomboniereTest-Regular-BF649503c6e58a9.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Bomboniere';
+  src: url('../Fontes/bomboniere-font-family/BomboniereTest-RegularItalic-BF649503c6ecfa2.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Medium (500) */
+@font-face {
+  font-family: 'Bomboniere';
+  src: url('../Fontes/bomboniere-font-family/BomboniereTest-Medium-BF649503c6ec818.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Bomboniere';
+  src: url('../Fontes/bomboniere-font-family/BomboniereTest-MediumItalic-BF649503c6e62ad.otf') format('opentype');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* SemiBold (600) */
+@font-face {
+  font-family: 'Bomboniere';
+  src: url('../Fontes/bomboniere-font-family/BomboniereTest-SemiBold-BF649503c704919.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Bomboniere';
+  src: url('../Fontes/bomboniere-font-family/BomboniereTest-SemiBoldItalic-BF649503c716e41.otf') format('opentype');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Bold (700) */
+@font-face {
+  font-family: 'Bomboniere';
+  src: url('../Fontes/bomboniere-font-family/BomboniereTest-Bold-BF649503c610f29.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Bomboniere';
+  src: url('../Fontes/bomboniere-font-family/BomboniereTest-BoldItalic-BF649503c6a4541.otf') format('opentype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ExtraBold (800) */
+@font-face {
+  font-family: 'Bomboniere';
+  src: url('../Fontes/bomboniere-font-family/BomboniereTest-ExtraBold-BF649503c6633ca.otf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Bomboniere';
+  src: url('../Fontes/bomboniere-font-family/BomboniereTest-ExtraBoldItalic-BF649503c6b5666.otf') format('opentype');
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Black (900) */
+@font-face {
+  font-family: 'Bomboniere';
+  src: url('../Fontes/bomboniere-font-family/BomboniereTest-Black-BF649503c50a67b.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Bomboniere';
+  src: url('../Fontes/bomboniere-font-family/BomboniereTest-BlackItalic-BF649503c63e276.otf') format('opentype');
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}

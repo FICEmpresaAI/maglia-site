@@ -1,0 +1,6 @@
+/* ===== Base das páginas Sobre nós e Conteúdo ===== */
+.pg{background:#fff;margin:0}.pg .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.pg .n4 a{color:inherit}.pg .n4 a.n4-bt{color:#fff!important}
+.pg :is(button,a,summary):focus-visible{outline:3px solid #AF5656;outline-offset:4px}
+.pg-fix{display:none}
+@media(max-width:760px){.n4-bt.pg-fix{display:flex;position:fixed;z-index:60;right:16px;bottom:calc(14px + env(safe-area-inset-bottom));min-height:50px;padding:0 20px;background:#EEE5D6!important;color:#1C2442!important;box-shadow:0 6px 22px rgba(20,26,48,.22);opacity:0;visibility:hidden;translate:0 24px;transition:opacity .3s,translate .45s cubic-bezier(.22,1,.36,1),visibility .3s}.pg-fix.v{opacity:1;visibility:visible;translate:0 0}}
