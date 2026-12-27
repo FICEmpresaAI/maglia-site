@@ -1,0 +1,101 @@
+/* CAPA CLARA: só a primeira tela muda */
+html body .hero{background:#F6F6F6!important}
+html body .hero>.hero-background{background:#F6F6F6 url("/images/Banner/capa-clara-poster_16x9.webp?v=2") center/cover no-repeat!important}
+html body .hero>.hero-overlay{background:none!important}
+html body .hero .hero-eyebrow{color:#964545!important}
+html body .hero #hero-title{color:#1C2442!important;text-shadow:none!important}
+html body .hero .hero-description{color:#3F485E!important;text-shadow:none!important}
+html body .hero .button-primary{background:#1C2442!important;border-color:#1C2442!important;color:#fff!important}
+html body .hero .button-primary:hover{background:#AF5656!important;border-color:#AF5656!important}
+html body .hero .button-secondary{background:rgba(255,255,255,.88)!important;border-color:rgba(28,36,66,.45)!important;color:#1C2442!important}
+html body .hero .button-secondary:hover{background:#fff!important;border-color:#1C2442!important}
+html body .hero .hero-bottom-line,html body .hero .hero-bottom-line span{color:#3F485E!important}
+@media(orientation:portrait) and (min-width:600px){html body .hero>.maglia-hero-video{object-position:50% 100%!important}html body .hero>.hero-background{background-position:50% 100%!important}}
+@media(orientation:portrait){html body .hero>.hero-background{background-image:url("/images/Banner/capa-clara-poster_9x16.webp?v=2")!important}}
+
+/* ===== HEADER MAGLIA (11/12/2026): uma linha, sem caixas, sempre claro ===== */
+html body .site-header,html body .site-header.is-scrolled{top:0!important;left:0!important;right:0!important;width:auto!important;max-width:none!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;transform:none;transition:background-color .4s,box-shadow .4s,transform .5s cubic-bezier(.22,1,.36,1)!important}
+html body .site-header.t-rol{background:#F8F7F4!important;box-shadow:0 1px 0 rgba(28,36,66,.1)!important}
+html body .site-header.t-some{transform:translateY(-100%)!important}
+html body .site-header .header-container{width:min(1360px,calc(100% - 2*var(--gutter-inline,24px)))!important;max-width:none!important;margin:0 auto!important;padding:0!important;min-height:80px!important;display:flex!important;align-items:center!important;gap:clamp(24px,3vw,52px)!important}
+html body .site-header .header-logo-link{position:relative!important;display:block!important;flex:none!important;width:128px!important;max-width:none!important;height:38px!important;padding:0!important;margin-right:auto!important;overflow:visible!important}
+html body .site-header .header-logo{position:absolute!important;inset:auto!important;left:-22.7px!important;top:-30px!important;width:173.4px!important;height:97.5px!important;max-width:none!important;max-height:none!important;object-fit:fill!important;transform:none!important}
+html body .site-header .desktop-nav{flex:none!important;display:flex!important;gap:clamp(22px,2.4vw,40px)!important;padding:0!important;background:none!important}
+html body .site-header .desktop-nav>a,html body .site-header .desktop-nav>button{position:relative;display:inline-flex!important;align-items:center;gap:7px;min-height:44px;padding:0!important;background:none!important;color:#1C2442!important;opacity:1!important;font-size:14px!important;font-weight:400!important;letter-spacing:0!important}
+html body .site-header .desktop-nav>a::after,html body .site-header .desktop-nav>button::after{content:"";position:absolute;left:0;right:0;bottom:10px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:0 50%;transition:transform .45s cubic-bezier(.22,1,.36,1)}
+html body .site-header .desktop-nav>a:hover::after,html body .site-header .desktop-nav>button:hover::after,html body .site-header .desktop-nav>button[aria-expanded=true]::after,html body .site-header .desktop-nav>a[aria-current=page]::after{transform:none}
+html body .site-header .desktop-nav .header-chevron{width:5px!important;height:5px!important}
+html body .site-header .header-cta{flex:none;display:inline-flex!important;align-items:center;gap:8px!important;min-height:44px!important;height:auto!important;padding:0!important;margin-left:clamp(6px,1vw,16px);background:none!important;border:0!important;border-radius:0!important;box-shadow:inset 0 -1px 0 #1C2442!important;color:#1C2442!important;font-size:14px!important;font-weight:500!important;letter-spacing:0!important}
+html body .site-header .header-cta>span{display:inline-grid!important;place-items:center;transition:transform .45s cubic-bezier(.22,1,.36,1)}
+html body .site-header .header-cta svg{display:block!important;width:14px;height:14px}
+html body .site-header .header-cta .maglia-vector-arrow{display:inline-grid!important;font-size:0!important}
+html body .site-header .header-cta:hover>span{transform:translate(2px,-2px)}
+html body .site-header .menu-toggle{display:none!important}
+@media(max-width:900px){html body .site-header .desktop-nav{gap:18px!important}html body .site-header .desktop-nav>a,html body .site-header .desktop-nav>button{font-size:13px!important}}
+/* celular: logo e a palavra "Menu"; o menu abre em tela cheia clara */
+@media(max-width:700px){html body .site-header .header-container{min-height:64px!important;width:calc(100% - 40px)!important}
+html body .site-header .desktop-nav,html body .site-header .header-cta{display:none!important}
+html body .site-header .header-logo-link{width:112px!important;height:33px!important}html body .site-header .header-logo{left:-19.9px!important;top:-26.2px!important;width:151.7px!important;height:85.3px!important}
+html body .site-header .menu-toggle{display:inline-flex!important;flex-direction:row!important;align-items:center!important;justify-content:flex-end!important;width:auto!important;height:44px!important;min-width:64px;padding:0!important;background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;color:#1C2442!important;font:500 15px/1 Satoshi,system-ui,sans-serif!important}
+html body .site-header .menu-toggle span{display:none!important}
+html body .site-header .menu-toggle::before{content:"Menu"}html body .site-header.menu-open .menu-toggle::before{content:"Fechar"}
+html body .site-header.menu-open{background:#F8F7F4!important;box-shadow:0 1px 0 rgba(28,36,66,.1)!important;transform:none!important}
+html body .site-header .mobile-nav{width:calc(100% - 40px)!important;margin:0 auto!important;padding:0!important;background:none!important;border:0!important;box-shadow:none!important;color:#1C2442!important}
+html body .site-header.menu-open .mobile-nav{height:calc(100svh - 64px)!important;max-height:none!important;padding:18px 0 32px!important;overflow:auto!important}
+html body .site-header .mobile-nav>a:not(.mobile-nav-cta),html body .site-header .mobile-nav>button{padding:14px 0!important;color:#1C2442!important;font-size:28px!important;font-weight:400!important;letter-spacing:-.02em!important;border-color:rgba(28,36,66,.12)!important}
+html body .site-header .mobile-services-submenu a{color:#1C2442!important;border-color:rgba(28,36,66,.12)!important}
+html body .site-header .mobile-nav-cta{margin-top:28px!important;align-self:flex-start;display:inline-flex!important;gap:8px;min-height:44px;padding:0!important;background:none!important;border:0!important;border-radius:0!important;box-shadow:inset 0 -1px 0 #1C2442!important;color:#1C2442!important;font-size:18px!important;font-weight:500!important}}
+
+/* ===== "Os fios": header sem linhas de contorno; descendo vira o botão dos fios; subindo volta ===== */
+html body .site-header,html body .site-header.is-scrolled{background:transparent!important;box-shadow:none!important}
+html body .site-header.t-rol{background:rgba(248,247,244,.72)!important;-webkit-backdrop-filter:blur(18px) saturate(1.2)!important;backdrop-filter:blur(18px) saturate(1.2)!important;box-shadow:none!important}
+/* hover do menu: um ponto rosa no lugar do sublinhado */
+html body .site-header .desktop-nav>a::after,html body .site-header .desktop-nav>button::after{left:50%!important;right:auto!important;width:4px!important;height:4px!important;bottom:4px!important;border-radius:50%;background:#AF5656!important;transform:translateX(-50%) scale(0)!important;transition:transform .4s cubic-bezier(.22,1,.36,1)!important}
+html body .site-header .desktop-nav>a:hover::after,html body .site-header .desktop-nav>button:hover::after,html body .site-header .desktop-nav>button[aria-expanded=true]::after{transform:translateX(-50%) scale(1)!important}
+html body .site-header .desktop-nav>button .header-chevron{margin-left:2px}
+/* Fale conosco: botão azul cheio, sem contorno */
+html body .site-header .header-cta{min-height:42px!important;padding:0 18px 0 20px!important;border-radius:999px!important;background:#1C2442!important;color:#F8F7F4!important;box-shadow:none!important;transition:background-color .35s!important}
+html body .site-header .header-cta:hover{background:#AF5656!important}
+html.t-trava{overflow:hidden}
+@media(max-width:700px){
+
+html body .site-header .menu-toggle{background:#1C2442!important;color:#F8F7F4!important;border-radius:999px!important;padding:0 16px!important;height:40px!important;font-size:14px!important}}
+@media(prefers-reduced-motion:reduce){}
+
+/* ===== submenu de Serviços: sem contorno, sem bege no hover, com a malha da marca ===== */
+html body #maglia-services-popover{border:0!important;border-radius:20px!important;margin-top:12px!important;padding:26px 26px 18px!important;background:#F8F7F4!important;box-shadow:0 34px 70px -34px rgba(28,36,66,.42),0 4px 14px -8px rgba(28,36,66,.12)!important;overflow:hidden!important;counter-reset:serv}
+html body #maglia-services-popover::after{content:"";position:absolute;right:-150px;bottom:-150px;width:330px;height:250px;background:url("/images/elementos/malha-ondulacao.svg") center/180% auto no-repeat;opacity:.22;transform:rotate(-14deg);pointer-events:none}
+html body #maglia-services-popover>*{position:relative;z-index:1}
+html body #maglia-services-popover .service-menu-label{margin:0 0 10px!important;padding:0 0 0 2px!important;font-size:11px!important;letter-spacing:.18em!important;color:#AF5656!important}
+html body #maglia-services-popover .service-menu-option{display:grid!important;grid-template-columns:30px 1fr 18px!important;align-items:start!important;gap:0 6px!important;padding:14px 2px!important;margin:0!important;border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important;counter-increment:serv;transition:opacity .3s!important}
+html body #maglia-services-popover .service-menu-option::before{content:"0" counter(serv);font-size:11px;letter-spacing:.1em;color:#AF5656;padding-top:5px}
+html body #maglia-services-popover .service-menu-option:hover,html body #maglia-services-popover .service-menu-option:focus-visible{background:none!important}
+html body #maglia-services-popover .service-menu-copy{transition:transform .45s cubic-bezier(.22,1,.36,1)!important}
+html body #maglia-services-popover .service-menu-title{font-size:17px!important;font-weight:500!important;letter-spacing:-.01em!important}
+html body #maglia-services-popover .service-menu-description{margin-top:4px!important;color:#6B7385!important}
+html body #maglia-services-popover .service-menu-arrow{color:#1C2442!important;opacity:.35;transition:transform .45s cubic-bezier(.22,1,.36,1),opacity .3s,color .3s!important}
+html body #maglia-services-popover:hover .service-menu-option:not(:hover){opacity:.42}
+html body #maglia-services-popover .service-menu-option:hover .service-menu-copy{transform:translateX(6px)}
+html body #maglia-services-popover .service-menu-option:hover .service-menu-arrow{opacity:1;color:#AF5656!important;transform:translate(2px,-2px)}
+html body #maglia-services-popover .service-menu-footer{display:inline-flex!important;width:auto!important;align-items:center;gap:8px;margin:12px 0 4px 2px!important;padding:0 18px 0 20px!important;min-height:40px;border:0!important;border-radius:999px!important;background:#1C2442!important;color:#F8F7F4!important;font-size:14px!important;font-weight:500!important;transition:background-color .35s!important}
+html body #maglia-services-popover .service-menu-footer:hover{background:#AF5656!important;color:#F8F7F4!important}
+html body #maglia-services-popover .service-menu-footer svg{width:13px;height:13px}
+
+/* menu do celular: sem linhas, botão cheio */
+@media(max-width:700px){html body .site-header .mobile-nav>a:not(.mobile-nav-cta),html body .site-header .mobile-nav>button,html body .site-header .mobile-services-submenu a{border:0!important;box-shadow:none!important}
+html body .site-header .mobile-nav-cta{min-height:52px!important;padding:0 24px 0 26px!important;border-radius:999px!important;background:#1C2442!important;color:#F8F7F4!important;box-shadow:none!important;font-size:16px!important;display:inline-flex!important;align-items:center!important;gap:10px!important;line-height:1!important}
+html body .site-header .mobile-nav-cta>*{margin:0!important;display:inline-grid!important;place-items:center}html body .site-header .mobile-nav-cta svg{width:14px;height:14px}}
+
+/* sem numeração e sem o título "Conheça nossos serviços" */
+html body #maglia-services-popover .service-menu-label{display:none!important}
+html body #maglia-services-popover{padding-top:14px!important}
+html body #maglia-services-popover .service-menu-option{grid-template-columns:1fr 18px!important}
+html body #maglia-services-popover .service-menu-option::before{content:none!important;display:none!important}
+
+/* páginas com capa escura (foto ou cor): no topo, header claro; ao rolar, volta ao azul sobre o vidro */
+html body .site-header.t-hero-escuro:not(.t-rol):not(.menu-open) .header-logo{filter:brightness(0) invert(1)}
+html body .site-header.t-hero-escuro:not(.t-rol):not(.menu-open) .desktop-nav>a,html body .site-header.t-hero-escuro:not(.t-rol):not(.menu-open) .desktop-nav>button{color:#F8F7F4!important}
+html body .site-header.t-hero-escuro:not(.t-rol):not(.menu-open) .header-cta{background:#F8F7F4!important;color:#1C2442!important}
+html body .site-header.t-hero-escuro:not(.t-rol):not(.menu-open) .header-cta:hover{background:#AF5656!important;color:#F8F7F4!important}
+@media(max-width:700px){html body .site-header.t-hero-escuro:not(.t-rol):not(.menu-open) .menu-toggle{background:#F8F7F4!important;color:#1C2442!important}}
+html body .site-header .header-logo,html body .site-header .desktop-nav>a,html body .site-header .desktop-nav>button{transition:filter .4s,color .4s,opacity .35s!important}
